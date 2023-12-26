@@ -5,5 +5,5 @@
     * [Cockpit NG System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Cockpit-NG-System)
     * [Business Process](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Business-Process)
   * Diagrams
-    * [Type System Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams)
-    * [Module Dependencies Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams)
+    * [Type System Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Type-System)
+    * [Module Dependencies Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Module-Dependencies)
