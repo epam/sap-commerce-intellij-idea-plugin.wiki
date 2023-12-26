@@ -4,12 +4,12 @@ The Plugin adds Groovy integration into the Project.
 
 # Features
 
-* Automatic registration of the Groovy source directories during the Project import, such as `groovysrc` and `groovytestsrc`
+* Automatic registration of the Groovy source directories during the Project import, such as `groovysrc` and `groovytestsrc`.
 
 <img width="320" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/5dc0e8e9-d17e-427f-98aa-a5e4daa4f972">
 
-* Actions toolbar available for each Groovy file (ending with `.groovy`)
-* Automatic Groovy language injection into the ImpEx and Business Process XML files 
+* Actions toolbar available for each Groovy file (ending with `.groovy`).
+* Automatic Groovy language injection into the ImpEx and Business Process XML files.
 
 # Language Injection
 
@@ -19,10 +19,9 @@ Groovy language will be injected in every string literal starting with the `#%g
 
 <img width="664" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/cff6476a-b0ce-440b-8ced-21a7f9695a97">
 
-And that's not all, Groovy language will be also injected into the string literal of the `Script` type if `scriptType` set to `GROOVY`.
+And that's not all, Groovy language will be also injected into every string literal of the `content` column for `Script` type if `scriptType` set to `GROOVY`.
 
 <img width="825" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f6e1198c-bce8-46cb-bf97-9fa8fdc09204">
-
 
 ## Business Process
 
