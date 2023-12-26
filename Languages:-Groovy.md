@@ -17,9 +17,14 @@ The Plugin adds Groovy integration into the Project.
 
 Groovy language will be injected in every string literal starting with the `#%groovy%` prefix.
 
+<img width="664" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/cff6476a-b0ce-440b-8ced-21a7f9695a97">
+
 ## Business Process
 
-Groovy language will be injected in every XML tag name of `script` and attribute `type` equal to `GROOVY`. 
+Groovy language will be injected in every XML tag name of `script` with attribute `type="groovy"`. In case there is a `<![CDATA[ ... ]]!>` within the tag body Groovy language will be injected after `<![CDATA[`.
+
+<img width="981" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b2967692-fd57-4dd4-aa83-475b27a47dca">
+
 
 # Actions Toolbar
 
