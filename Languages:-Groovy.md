@@ -19,6 +19,11 @@ Groovy language will be injected in every string literal starting with the `#%g
 
 <img width="664" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/cff6476a-b0ce-440b-8ced-21a7f9695a97">
 
+And that's not all, Groovy language will be also injected into the string literal of the `Script` type if `scriptType` set to `GROOVY`.
+
+<img width="825" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f6e1198c-bce8-46cb-bf97-9fa8fdc09204">
+
+
 ## Business Process
 
 Groovy language will be injected in every XML tag name of `script` with attribute `type="groovy"`.
@@ -26,7 +31,6 @@ Groovy language will be injected in every XML tag name of `script` with attribu
 In case there is a `<![CDATA[ ... ]]!>` within the tag body Groovy language will be injected after `<![CDATA[`.
 
 <img width="981" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b2967692-fd57-4dd4-aa83-475b27a47dca">
-
 
 # Actions Toolbar
 
