@@ -18,5 +18,5 @@ Languages
   * [Kotlin](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Kotlin)
 
 Diagrams
-  * [Type System Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Type-System)
-  * [Module Dependencies Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Module-Dependencies)
+  * [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Type-System)
+  * [Module Dependencies](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Module-Dependencies)
