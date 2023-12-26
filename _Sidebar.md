@@ -1,15 +1,22 @@
-* [Home](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki)
-  * Systems
-    * [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Type-System)
-    * [Bean System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Bean-System)
-    * [Cockpit NG System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Cockpit-NG-System)
-    * [Business Process](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Business-Process)
-  * Languages
-    * [ImpEx](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx)
-    * [FlexibleSearch](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-FlexibleSearch)
-    * [Polyglot Query](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Polyglot-Query)
-    * [Groovy](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Groovy)
-    * [Kotlin](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Kotlin)
-  * Diagrams
-    * [Type System Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Type-System)
-    * [Module Dependencies Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Module-Dependencies)
+[Home](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki)
+
+Project
+  * [Import](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Project:-Import)
+  * [Refresh](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Project:-Refresh)
+
+Systems
+  * [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Type-System)
+  * [Bean System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Bean-System)
+  * [Cockpit NG System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Cockpit-NG-System)
+  * [Business Process](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Business-Process)
+
+Languages
+  * [ImpEx](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx)
+  * [FlexibleSearch](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-FlexibleSearch)
+  * [Polyglot Query](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Polyglot-Query)
+  * [Groovy](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Groovy)
+  * [Kotlin](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Kotlin)
+
+Diagrams
+  * [Type System Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Type-System)
+  * [Module Dependencies Diagram](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Module-Dependencies)
