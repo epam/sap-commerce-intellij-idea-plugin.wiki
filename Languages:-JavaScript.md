@@ -6,7 +6,7 @@
 
 ## ImpEx
 
-JavaScript language will be injected in every string literal of the `Script` type if `scriptType` set to `JavaScript`.
+JavaScript language will be injected into every string literal of the `content` column for `Script` type if `scriptType` set to `JavaScript`.
 
 <img width="825" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/8dadcace-0038-4b2a-8d80-f6d5551f907d">
 
