@@ -1,6 +1,6 @@
 # Features
 
-* Automatic Groovy language injection into the ImpEx and Business Process XML files.
+* Automatic JavaScript language injection into the ImpEx and Business Process XML files.
 
 # Language Injection
 
