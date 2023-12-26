@@ -19,4 +19,5 @@ Languages
 
 Diagrams
   * [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Type-System)
+  * [Business Process](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Business-Process)
   * [Module Dependencies](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Module-Dependencies)
