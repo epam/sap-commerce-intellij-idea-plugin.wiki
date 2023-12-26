@@ -16,6 +16,7 @@ Languages
   * [Polyglot Query](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Polyglot-Query)
   * [Groovy](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Groovy)
   * [Kotlin](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Kotlin)
+  * [JavaScript](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-JavaScript)
 
 Diagrams
   * [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Type-System)
