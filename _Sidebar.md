@@ -15,6 +15,7 @@ Languages
   * [FlexibleSearch](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-FlexibleSearch)
   * [Polyglot Query](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Polyglot-Query)
   * [Groovy](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Groovy)
+  * [Java](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Java)
   * [Kotlin](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Kotlin)
   * [JavaScript](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-JavaScript)
 
