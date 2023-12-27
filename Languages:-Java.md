@@ -1,4 +1,4 @@
-# In-code features
+# In Code Features
 
 ## Show inline hint for `dynamic` attributes
 
