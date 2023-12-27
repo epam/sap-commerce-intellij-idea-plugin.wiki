@@ -10,7 +10,38 @@ There are two possible types of the hint.
 
 <img width="781" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/579866f9-7a56-4744-a8a3-11260e40d2d7">
 
-# Navigation
+## Live Templates
+
+> Official JetBrains documentation on [Using Live Template](https://www.jetbrains.com/help/idea/using-live-templates.html)
+
+**ysri** - injects template code for Spring dependency injection via `@Resource` annotation.
+```java
+@Resource(name = "<bean_id>")
+private <Bean_Class> <field_name>;
+```
+<img width="637" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b1aabe93-0c2d-4ab6-bb04-cd3acf69f342">
+
+**log4j2** - injects template code for Log4j2 Logger and takes current class name as an argument for Logger factory.
+```java
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+...
+private static final Logger LOG = LogManager.getLogger(<Class_Name>.class);
+...
+```
+<img width="612" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/ff6d7107-e2c2-43f1-b22f-5c52acd64a89">
+
+**slf4j** - injects template code for SLF4J Logger and takes current class name as an argument for Logger factory.
+```java
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+...
+private static final Logger LOG = LoggerFactory.getLogger(<Class_Name>.class);
+...
+```
+<img width="622" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/49126c3f-8844-4261-b645-1b14663fa355">
+
+# Generated Models
 
 > This feature depends on IntelliJ IDEA Project Index completion, only once Index is ready corresponding references will be resolved and available as navigable icons in the Gutter pane.
 
