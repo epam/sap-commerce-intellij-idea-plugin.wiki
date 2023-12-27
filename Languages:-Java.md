@@ -12,7 +12,7 @@ For model Item fields which require additional evaluation (such as relations), t
 
 ## How to use
 
-> Take a note that Java Type Renderers are **not** Project specific.
+> Take a note that the Java Type Renderers are **not** Project specific.
 >
 > It means that if multiple SAP Commerce projects sharing the same model `Item` one has to refresh the Type Renderer beforehand to grab current Project item type details. 
 
