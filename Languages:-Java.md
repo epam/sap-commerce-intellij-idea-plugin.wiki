@@ -36,14 +36,22 @@ If there are multiple declarations click on a Type Gutter Icon will list all of 
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/item_dark.svg" height="16px" width="16px"/> Gutter pane icon which leads to <strong>Item</strong> declaration and placed on a same line as Item class.
 <br><img width="655" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/ddfd9abc-80cc-46f5-8a82-b85f163579ad">
 
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/interceptor.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/interceptor_dark.svg" height="16px" width="16px"/> Gutter pane icon which evaluates <strong>Item's</strong> interceptors and placed on a same line as field constant name of `_TYPECODE`.
+
+> This feature relies on IntelliJ IDEA Ultimate edition and Spring plugin.
+
+<img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/4e559b2f-c192-42c4-a3d1-cba5928540d0">
+<img width="598" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f6fbd99d-b0d5-47c9-99b0-7baccade8173">
+
 <br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relation.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relation_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation</strong> declaration and placed on a same line as a static constant of the relation used by the Item.
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relation_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation</strong> declaration and placed on a same line as a field constant of the relation used by the Item.
 <br>Value of the constant is taken to identify the Relation by its case-insensitive name.
 <br><img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f7afc271-0af9-4107-bff7-e48c353ea680">
 
 <br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/orderingAttribute.svg" height="16px" width="16px"/>
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/orderingAttribute_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Item - ordering attribute</strong> declaration.
-<br>It is placed on a same line as a static constant of the ordering attribute used by the Item, its value is taken to identify the ordering attribute by its case-insensitive name.
+<br>It is placed on a same line as a field constant of the ordering attribute used by the Item, its value is taken to identify the ordering attribute by its case-insensitive name.
 <br>Ordering attribute is a result of the ordered `one-2-many` relation with ordered flag set to `true` for `many` side of the Relation.
 
 <img width="933" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/72d64133-79bf-4875-bbb7-e3a2de48f896">
@@ -51,7 +59,7 @@ If there are multiple declarations click on a Type Gutter Icon will list all of 
 <br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/attribute.svg" height="16px" width="16px"/>
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/attribute_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Item - attribute</strong> declaration. There are two places in the file where this icon is added.
 
-First of all, it is placed on a same line as a static constant of the attribute used by the Item, its value is taken to identify the attribute by its case-insensitive name.
+First of all, it is placed on a same line as a field constant of the attribute used by the Item, its value is taken to identify the attribute by its case-insensitive name.
 <br><img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f9014c24-a56d-47e8-92f1-f2328417d4fd">
 
 Secondly, it is placed on a same line as a method annotation `@Accessor`, its parameter's `qualifier` value is taken to identify the attribute by its case-insensitive name. Both _getter_ and _setter_ methods are supported.
