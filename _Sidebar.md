@@ -8,13 +8,11 @@ Project
 
 Systems
   * [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Type-System)
+    * [Preview](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems-Preview:-Type-System-Preview)
   * [Bean System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Bean-System)
+    * [Preview](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems-Preview:-Bean-System-Preview)
   * [Cockpit NG System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Cockpit-NG-System)
   * [Business Process](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Business-Process)
-
-Systems Preview
-  * [Type System Preview](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems-Preview:-Type-System-Preview)
-  * [Bean System Preview](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems-Preview:-Bean-System-Preview)
 
 Languages
   * [ImpEx](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx)
