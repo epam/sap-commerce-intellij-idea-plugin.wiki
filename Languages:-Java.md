@@ -14,7 +14,10 @@ For model Item fields which require additional evaluation (such as relations), t
 
 > Take a note that the Java Type Renderers are **not** Project specific.
 >
-> It means that if multiple SAP Commerce projects sharing the same model `Item` one has to refresh the Type Renderer beforehand to grab current Project item type details. 
+> It means that if multiple SAP Commerce projects sharing the same model `Item` one has to refresh the Type Renderer beforehand to grab current Project item type details.
+
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/hybrisIcon.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/hybrisIcon_dark.svg" height="16px" width="16px"/> Icon is added every time when the Plugin identifies model **Item**.
 
 During the debug session if the Plugin identifies SAP Commerce model **Item**, it adds new action `[y] Create Type Renderer` in the corresponding node.
 
