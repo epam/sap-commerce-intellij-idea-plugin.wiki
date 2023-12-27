@@ -41,13 +41,26 @@ If there are multiple declarations click on a Type Gutter Icon will list all of 
 <br>Value of the constant is taken to identify the Relation by its case-insensitive name.
 <br><img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f7afc271-0af9-4107-bff7-e48c353ea680">
 
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/orderingAttribute.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/orderingAttribute_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Item - ordering attribute</strong> declaration.
+<br>It is placed on a same line as a static constant of the ordering attribute used by the Item, its value is taken to identify the ordering attribute by its case-insensitive name.
+<br>Ordering attribute is a result of the ordered `one-2-many` relation with ordered flag set to `true` for `many` side of the Relation.
+
+<img width="933" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/72d64133-79bf-4875-bbb7-e3a2de48f896">
+
 <br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/attribute.svg" height="16px" width="16px"/>
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/attribute_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Item - attribute</strong> declaration. There are two places in the file where this icon is added.
 
-First of all, it is placed on a same line as a static constant of the attribute used by the Item, its value is taken to identify the Attribute by its case-insensitive name.
+First of all, it is placed on a same line as a static constant of the attribute used by the Item, its value is taken to identify the attribute by its case-insensitive name.
 <br><img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f9014c24-a56d-47e8-92f1-f2328417d4fd">
 
-Secondly, it is placed on a same line as a method annotation `@Accessor`, its parameter's `qualifier` value is taken to identify the Attribute by its case-insensitive name. Both _getter_ and _setter_ methods are supported.
+Secondly, it is placed on a same line as a method annotation `@Accessor`, its parameter's `qualifier` value is taken to identify the attribute by its case-insensitive name. Both _getter_ and _setter_ methods are supported.
 <br>
 <img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/8354f786-69d8-43ef-a865-22ba7de0545e">
 
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relationSource.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relationSource_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation - source</strong> declaration.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relationTarget.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relationTarget_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation - target</strong> declaration.
+
+> Both icons will be added in a same way as Item attribute (at constant field and method levels), the Plugin will distinguish attribute declaration from the relation qualifier on its own.
