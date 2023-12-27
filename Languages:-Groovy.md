@@ -33,6 +33,11 @@ In case there is a `<![CDATA[ ... ]]!>` within the tag body Groovy language will
 
 # Actions Toolbar
 
+The Toolbar availability settings can be changed via project specific [settings pane](#user-content-settings-pane) any moment.
+By default, the Toolbar will not be installed for Groovy files located in the `testsrc` and `groovytestsrc` folders.
+
+The Toolbar will be automatically added to every Groovy file and give quick access to various actions listed below.
+
 <img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/actions/execute.svg" height="16px" width="16px"/>
 <img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/actions/execute_dark.svg" height="16px" width="16px"/> <strong>Execute Groovy Script</strong> <sup>(with commit)</sup>
 <br>
@@ -71,4 +76,4 @@ Grants access to remote connections settings, as well as shows information about
 
 # Settings Pane
 
-<img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/671f66fa-245d-43f0-8437-06be2555254d">
+<img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/0b87b81c-5002-4cd6-bb16-441d4bcf6687">
