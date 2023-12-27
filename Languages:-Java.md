@@ -6,7 +6,7 @@
 
 If FlexibleSearch specific elements identified in the Java string literals, FlexibleSearch language will be injected accordingly.
 
-Injection is supported for different string literals.
+Injection is supported for different string literals declared as constants or variables. Injection is **NOT** supported for method parameters.
 
 * Simple string: `"SELECT {PK} FROM {Product}"`
 * Multiline string: `"""SELECT {PK} FROM {Product}"""`
