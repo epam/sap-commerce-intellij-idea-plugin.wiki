@@ -12,6 +12,10 @@ Systems
   * [Cockpit NG System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Cockpit-NG-System)
   * [Business Process](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Business-Process)
 
+Systems Preview
+  * [Type System Preview](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems-Preview:-Type-System-Preview)
+  * [Bean System Preview](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems-Preview:-Bean-System-Preview)
+
 Languages
   * [ImpEx](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx)
   * [FlexibleSearch](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-FlexibleSearch)
