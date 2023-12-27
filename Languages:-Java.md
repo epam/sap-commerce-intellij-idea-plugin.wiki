@@ -1,3 +1,15 @@
+# In-code features
+
+## Show inline hint for `dynamic` attributes
+
+Dynamic handlers and logic behind may cause unexpected performance degradation. To ensure that Model's dynamic attribute is used on purpose the Plugin adds inline hint for `getter` and `setter` methods.
+
+There are two possible types of the hint.
+* `dynamic` - just an indicator that corresponding method is using dynamic handler behind the scene.
+* `dynamic⌝` - indicates that Spring Bean declared via `persistence` tag has been resolved, `command + click` on the hint will open corresponding Spring Bean class.
+
+<img width="781" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/579866f9-7a56-4744-a8a3-11260e40d2d7">
+
 # Navigation
 
 > This feature depends on IntelliJ IDEA Project Index completion, only once Index is ready corresponding references will be resolved and available as navigable icons in the Gutter pane.
