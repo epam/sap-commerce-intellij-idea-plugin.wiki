@@ -3,6 +3,7 @@
 Project
   * [Import](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Project:-Import)
   * [Refresh](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Project:-Refresh)
+  * [Structure](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Project:-Structure)
   * [Rebuild](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Project:-Rebuild)
 
 Systems
