@@ -1,7 +1,3 @@
-The Plugin adds Groovy integration into the Project.
-
-<img width="834" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b5cf7680-66fc-4894-9d93-5420166b2243">
-
 # Features
 
 * Automatic registration of the Groovy source directories during the Project import, such as `groovysrc` and `groovytestsrc`.
@@ -38,7 +34,9 @@ By default, the Toolbar will not be installed for Groovy files located in the `t
 
 The Toolbar will be automatically added to every Groovy file and give quick access to various actions listed below.
 
-<img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/actions/execute.svg" height="16px" width="16px"/>
+<img width="834" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b5cf7680-66fc-4894-9d93-5420166b2243">
+
+<br><img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/actions/execute.svg" height="16px" width="16px"/>
 <img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/actions/execute_dark.svg" height="16px" width="16px"/> <strong>Execute Groovy Script</strong> <sup>(with commit)</sup>
 <br>
 <img width="239" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/e4038022-f617-4696-9cb4-21bf8aac9e2c">
@@ -74,6 +72,8 @@ Opens the Plugin specific IDEA settings pane for Groovy.
 
 Grants access to remote connections settings, as well as shows information about current active remote connection.
 
-# Settings Pane
+# Settings
+
+The Plugin's Groovy settings are Project specific and can be found under `[y] SAP Commerce` -> `Project Settings`.
 
 <img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/0b87b81c-5002-4cd6-bb16-441d4bcf6687">
