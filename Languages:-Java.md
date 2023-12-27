@@ -1,3 +1,36 @@
+# Advanced Debugger
+
+> This feature is based on IntelliJ IDEA [Custom Type Renderers](https://www.jetbrains.com/help/idea/customizing-views.html#renderers).
+
+SAP Commerce Models are not easy to debug due fact that they have only single field `ctx` which is available in the Debug preview.
+
+This means that every time there is a need to get a value from the SAP Commerce Model’s attribute or relation, one must execute Code Evaluation.
+
+But with the Plugin it is possible to preview all `attributes` / `relations` / `collections` / `maps` in the Debugger preview for SAP Commerce Models thanks to created on-the-fly custom Java Type Renderers.
+
+For model Item fields which require additional evaluation (such as relations), the Plugin adds lazy evaluation of the values, handled by `On-demand` flag of the configured custom expression.
+
+## How to use
+
+> Take a note that Java Type Renderers are **not** Project specific.
+>
+> It means that if multiple SAP Commerce projects sharing the same model `Item` one has to refresh the Type Renderer beforehand to grab current Project item type details. 
+
+During the debug session if the Plugin identifies SAP Commerce model **Item**, it adds new action `[y] Create Type Renderer` in the corresponding node.
+
+<img width="1221" alt="Screenshot 2023-12-27 at 16 50 11" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b508787c-c885-4491-8a99-85b93fb75a6c">
+
+When clicked new Type Renderer will be created name of `[y] <Class_Name>` and available via Application Settings `Java Type Renderers`.
+
+<img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/5f27e6bb-e7c2-42ae-8c95-74e6d13fff46">
+
+If custom Type Renderer is already defined for a model **Item**, the Plugin will add different action `[y] Refresh Type Renderer`.
+
+This Action will re-read Item definition in the current Project and re-create custom Type Renderer.
+
+<img width="1221" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/e6c2b5e3-1274-47a2-85ad-ae52aa22a575">
+
+
 # In Code Features
 
 ## Language Injection
