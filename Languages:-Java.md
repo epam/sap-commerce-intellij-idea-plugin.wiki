@@ -1,6 +1,25 @@
 # In Code Features
 
-## Show inline hint for `dynamic` attributes
+## Language Injection
+
+> Detailed **FlexibleSearch** language injection covered in the corresponding section of the [FlexibleSearch: Language Injection - Java](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-FlexibleSearch#java) wiki.
+
+If FlexibleSearch specific elements identified in the Java string literals, FlexibleSearch language will be injected accordingly.
+
+Injection is supported for different string literals.
+
+* Simple string: `"SELECT {PK} FROM {Product}"`
+* Multiline string: `"""SELECT {PK} FROM {Product}"""`
+* Complex string with concatenation: `"SELECT {PK} FROM {" + ProductModel._TYPECODE + "}"`
+
+<img width="901" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/d04a7fe3-1db5-43f1-b859-075013b7b0ab">
+
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/flexibleSearchFileIcon.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/flexibleSearchFileIcon_dark.svg" height="16px" width="16px"/> Gutter pane icon which copies complete & auto-formatted FlexibleSearch to the clipboard and placed on a same line as FlexibleSearch string literal.
+
+<img width="792" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f4c66093-8c10-4fed-a3d6-8d46a7f882c0">
+
+## Inline hint for `dynamic` attributes
 
 Dynamic handlers and logic behind may cause unexpected performance degradation. To ensure that Model's dynamic attribute is used on purpose the Plugin adds inline hint for `getter` and `setter` methods.
 
