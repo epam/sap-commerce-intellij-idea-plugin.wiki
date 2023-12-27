@@ -25,13 +25,13 @@ Dynamic handlers and logic behind may cause unexpected performance degradation. 
 
 There are two possible types of the hint.
 * `dynamic` - just an indicator that corresponding method is using dynamic handler behind the scene.
-* `dynamic⌝` - indicates that Spring Bean declared via `persistence` tag has been resolved, `command + click` on the hint will open corresponding Spring Bean class.
+* `dynamic⌝` - indicates that the Spring Bean declared via `persistence` tag has been resolved, `command + click` on the hint will open corresponding Spring Bean class.
 
 <img width="781" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/579866f9-7a56-4744-a8a3-11260e40d2d7">
 
 ## Live Templates
 
-> Official JetBrains documentation on [Using Live Template](https://www.jetbrains.com/help/idea/using-live-templates.html)
+> Official JetBrains documentation on [Using Live Template](https://www.jetbrains.com/help/idea/using-live-templates.html).
 
 **ysri** - injects template code for Spring dependency injection via `@Resource` annotation.
 ```java
