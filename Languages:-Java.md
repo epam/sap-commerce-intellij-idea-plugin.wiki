@@ -57,6 +57,14 @@ Injection is supported for different string literals declared as constants or va
 
 ## Inline hint for `dynamic` attributes
 
+> Official documentation for [Dynamic Attributes](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/8bb46096866910149208fae7c4ec7596.html?locale=en-US)
+>
+> Spring reference resolution available only for IntelliJ IDEA **Ultimate** with Spring plugin enabled.
+
+The Plugin supports both declarations of the dynamic handler.
+* via `<persistence attributeHandler="..."/>`
+* via Spring Bean id of `<ItemtypeCode>_<attributeQualifier>AttributeHandler`
+
 Dynamic handlers and logic behind may cause unexpected performance degradation. To ensure that Model's dynamic attribute is used on purpose the Plugin adds inline hint for `getter` and `setter` methods.
 
 There are two possible types of the hint.
