@@ -23,6 +23,9 @@ Languages
   * [Kotlin](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Kotlin)
   * [JavaScript](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-JavaScript)
 
+Frameworks
+  * [Spring](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Frameworks:-Spring)
+
 Diagrams
   * [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Type-System)
   * [Business Process](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Diagrams:-Business-Process)
