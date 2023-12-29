@@ -10,7 +10,7 @@ Thanks to custom language model support enabled by the Plugin it is possible to 
 
 * Language model
   * variables
-  * header (modes, parameters, nested parameters, modifiers)
+  * header (modes, parameters, nested parameters, modifiers, abbreviations)
   * value lines (subtypes, values, multiline values)
   * document id
   * types
