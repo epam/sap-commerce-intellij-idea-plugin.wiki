@@ -58,8 +58,8 @@ Injection is supported for different string literals declared as constants or va
 ## Inline hint for `dynamic` attributes
 
 > Official documentation for [Dynamic Attributes](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/8bb46096866910149208fae7c4ec7596.html?locale=en-US)
->
-> Spring reference resolution available only for IntelliJ IDEA **Ultimate** with Spring plugin enabled.
+
+> Spring Bean reference resolution covered in the corresponding wiki section [Spring](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Frameworks:-Spring).
 
 The Plugin supports both declarations of the dynamic handler.
 * via `<persistence attributeHandler="..."/>`
