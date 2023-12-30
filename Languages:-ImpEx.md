@@ -75,8 +75,9 @@ ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` se
     * types
 
 # Global Type System
-# Syntax Highlighting
+# Syntax
 
+## Highlighting
 The Plugin adds syntax highlighting for several places to simplify understanding of the current context.
 
 When user places a cursor on a value line element the Plugin will highlight corresponding header parameter.
@@ -91,11 +92,23 @@ When user places a cursor on a macro declaration the Plugin will highlight its u
 
 <img width="765" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/4e768db3-f770-4f90-95c6-3d4fa34be8e9">
 
-# Syntax Commenting
-# Syntax Formatter
-# Code Formatting
-# Code Completion
-# Code Reference Resolution
+## Commenting
+
+According to specification of the ImpEx language lines starting with the `#` character represent comments.
+
+Custom Lexer ensures that such lines will be considered as comments by IntelliJ IDEA.
+
+As a result lines starting with the `#` will be "greyed-out" and excluded from the processing by IDE.
+
+<img width="757" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/73442513-9141-44fc-b10b-3bd79ece43f5">
+
+## Formatter
+
+# Code
+## Formatting
+## Completion
+## Reference Resolution
+
 # Usage Highlighting
 # Reference Search
 # Usages Search
