@@ -1,4 +1,4 @@
-> Official documentation on [ImpEx](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/8bee5297866910149854898187b16c96.html).
+> Official documentation on [ImpEx](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/8bee5297866910149854898187b16c96.html) | [Data Management with ImpEx](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/1b6dd3451fc04c3aa8e95937e9ef2471.html).
 
 [![Grammar](https://img.shields.io/badge/Grammar-ImpEx.bnf-blue)](https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/src/com/intellij/idea/plugin/hybris/impex/Impex.bnf)
 [![Lexer](https://img.shields.io/badge/Lexer-ImpEx.flex-blue)](https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/src/com/intellij/idea/plugin/hybris/impex/Impex.flex)
@@ -27,14 +27,24 @@ UPDATE GenericItem[processor = de.hybris.platform.commerceservices.impex.impl.Co
 
 <img width="376" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/ac1ce87d-2272-43a1-9302-1d49c0b057c8">
 
-# Language Model
-    * variables
-    * header (modes, parameters, nested parameters, modifiers, abbreviations)
-    * value lines (subtypes, values, multiline values)
-    * document id
-    * types
+# Language Model & Features
+
+It is an ultimate goal to replicate ImpEx language with all its capabilities as it's seen by SAP Commerce.
+
+At this stage the Plugin supports most, if not all, capabilities of the Language, such as:
+
+* macros <sup>(variables)</sup>.
+* header (modes, types, parameters, nested parameters, modifiers, abbreviations)
+* value lines (subtypes, values, multiline values)
+* document id
+* comments
+* scripting
 
 # Global Type System
+
+> Interaction with the Type System depends on a project index and will be available once it's completed.
+
+Thanks to pre-parsed, cached and always up-to-date representation of the [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Type-System) the Plugin enables its support in ImpEx files via rich code completion, navigation and reference resolution.
 
 # Color Scheme
 
