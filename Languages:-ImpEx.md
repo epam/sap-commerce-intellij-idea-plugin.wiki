@@ -115,6 +115,15 @@ $END_USERRIGHTS
 # Language Injection
 # Inlay Hints
 # Actions Toolbar
+
+# Copyright
+
+> This feature depends on [Copyright](https://plugins.jetbrains.com/plugin/13114-copyright) plugin and expects that corresponding configuration has been made.
+
+The Plugin adds possibility to add copyright block to an ImpEx file.
+
+<img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/c85fa478-3ca6-4c16-bcb6-7abc56d10eb6">
+
 # Inspection Rules & Fixes
 # User Rights
 
