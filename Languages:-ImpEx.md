@@ -76,6 +76,21 @@ ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` se
 
 # Global Type System
 # Syntax Highlighting
+
+The Plugin adds syntax highlighting for several places to simplify understanding of the current context.
+
+When user places a cursor on a value line element the Plugin will highlight corresponding header parameter.
+
+<img width="1053" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/cdeb1233-17c9-4394-b198-1426b48fb63a">
+
+When user places a cursor on a header parameter the Plugin will highlight all related value groups. It does not matter is cursor is placed on a parameter itself or one of it nested modifiers.
+
+<img width="1053" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/bcadf193-e170-4532-8ffc-97fcfa9c7e25">
+
+When user places a cursor on a macro declaration the Plugin will highlight its usages and vice-versa.
+
+<img width="765" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/4e768db3-f770-4f90-95c6-3d4fa34be8e9">
+
 # Syntax Commenting
 # Syntax Formatter
 # Code Formatting
@@ -88,6 +103,7 @@ ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` se
 # Structure View
 # Breadcrumb Navigation
 # Refactoring Support + Renaming
+
 # Live Templates
 
 > Official documentation [Live Templates](https://www.jetbrains.com/help/idea/using-live-templates.html)
