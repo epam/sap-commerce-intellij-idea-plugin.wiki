@@ -34,11 +34,11 @@ It is an ultimate goal to replicate ImpEx language with all its capabilities as 
 At this stage the Plugin supports most, if not all, capabilities of the Language, such as:
 
 * macros <sup>(variables)</sup>.
-* header (modes, types, parameters, nested parameters, modifiers, abbreviations)
-* value lines (subtypes, values, multiline values)
-* document id
-* comments
-* scripting
+* header (modes, types, parameters, nested parameters, modifiers, abbreviations).
+* value lines (subtypes, values, multiline values).
+* document id.
+* comments.
+* scripting.
 
 # Global Type System
 
@@ -74,6 +74,11 @@ It is possible to customise representation of the various elements of an ImpEx f
 * User Rights
 * etc.
 
+The Plugin will color odd / even value lines and, in addition to that, `unique=true` parameters will be styled with the **bold** font.
+
+<img width="765" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/7c913aa2-e575-4c74-b02f-8a1deebc424f">
+
+
 ImpEx Color scheme can be customised via IntelliJ IDEA application `Color Scheme` settings.
 
 <img width="1012" alt="Screenshot 2023-12-30 at 11 33 55" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/1c3f69e3-7333-484b-89cd-3115de318dbc">
@@ -104,8 +109,6 @@ As a result lines starting with the `#` will be "greyed-out" and excluded from t
 
 <img width="757" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/73442513-9141-44fc-b10b-3bd79ece43f5">
 
-## Formatter
-
 # Code
 
 ## Code Style
@@ -118,8 +121,23 @@ ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` se
 
 <img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/202a738b-8837-4d7e-af4c-bc34023fedd9">
 
-## Formatting
 ## Completion
+
+Code completion will be available for multiple places and in various circumstances.
+
+**Header modes** - when cursor is placed on a new line.
+
+<img width="336" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/df771711-7e4e-49e5-89a7-2e026529ee8a">
+
+**All types** - when cursor is placed after the header mode.
+
+<img width="752" alt="Screenshot 2023-12-30 at 13 19 44" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/63f3dd9a-f852-4068-9ce0-ace13db41018">
+
+**Header parameter** - after the `;` character in the header line. Also known as `attributes`.
+
+<img width="752" alt="Screenshot 2023-12-30 at 13 25 47" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/604acac1-25f1-4723-a8de-d3d44e9d1619">
+
+
 ## Reference Resolution
 
 # Usage Highlighting
