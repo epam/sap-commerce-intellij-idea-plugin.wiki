@@ -31,6 +31,28 @@ UPDATE GenericItem[processor = de.hybris.platform.commerceservices.impex.impl.Co
 
 The Plugin ships color schemes for both **Default** <sup>(light)</sup> and **Darkula** <sup>(dark)</sup> color schemes.
 
+It is possible to customise representation of the various elements of an ImpEx file.
+
+* Macro and variables
+* Header elements
+  * Modes
+  * Type
+  * Parameters
+  * Parameter modifiers
+  * Separators
+* Value line elements
+  * Sub type
+  * Value of specific type - int, string, etc.
+  * Special values
+  * Collection prefixes
+  * Delimiters
+  * Separators
+* Comment blocks
+* Brackets 
+* Bad characters
+* User Rights
+* etc.
+
 ImpEx Color scheme can be customised via IntelliJ IDEA application `Color Scheme` settings.
 
 <img width="1012" alt="Screenshot 2023-12-30 at 11 33 55" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/1c3f69e3-7333-484b-89cd-3115de318dbc">
