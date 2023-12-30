@@ -8,11 +8,13 @@ Thanks to the custom language model support enabled by the Plugin it is possible
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/impexFile.svg" height="16px" width="16px"/>
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/impexFile_dark.svg" height="16px" width="16px"/> Custom icon for ImpEx file type is shipped with The Plugin.
 
-# File Creation
+# File
 
 > Official documentation on [Scratch files](https://www.jetbrains.com/help/idea/scratches.html) | [File templates](https://www.jetbrains.com/help/idea/using-file-and-code-templates.html#create-new-template).
 
-It is possible to create new blank ImpEx file at any moment, just start typing `ImpEx` in the Scratches popup and click enter. Created ImpEx scratch file will not have any content.
+The Plugin adds new file type `ImpEx` with the `.impex` file extension.
+
+Thanks to that it is possible to create new blank ImpEx file at any moment, just start typing `ImpEx` in the Scratches popup and click enter. Created ImpEx scratch file will not have any content.
 
 <img width="387" alt="Screenshot 2023-12-30 at 11 03 22" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/3bce0f9d-6d8a-4874-ba86-6ac6cae26481">
 
@@ -24,6 +26,15 @@ UPDATE GenericItem[processor = de.hybris.platform.commerceservices.impex.impl.Co
 ```
 
 <img width="376" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/ac1ce87d-2272-43a1-9302-1d49c0b057c8">
+
+# Language Model
+    * variables
+    * header (modes, parameters, nested parameters, modifiers, abbreviations)
+    * value lines (subtypes, values, multiline values)
+    * document id
+    * types
+
+# Global Type System
 
 # Color Scheme
 
@@ -57,26 +68,7 @@ ImpEx Color scheme can be customised via IntelliJ IDEA application `Color Scheme
 
 <img width="1012" alt="Screenshot 2023-12-30 at 11 33 55" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/1c3f69e3-7333-484b-89cd-3115de318dbc">
 
-# Code Style
-
-> Official documentation [Code Style](https://www.jetbrains.com/help/idea/settings-code-style.html)
-
-The Plugin ships with predefined code style for ImpEx files which supports different code formatting options.
-
-ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` settings.
-
-<img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/202a738b-8837-4d7e-af4c-bc34023fedd9">
-
-# Language Model
-    * variables
-    * header (modes, parameters, nested parameters, modifiers, abbreviations)
-    * value lines (subtypes, values, multiline values)
-    * document id
-    * types
-
-# Global Type System
 # Syntax
-
 ## Highlighting
 The Plugin adds syntax highlighting for several places to simplify understanding of the current context.
 
@@ -105,6 +97,17 @@ As a result lines starting with the `#` will be "greyed-out" and excluded from t
 ## Formatter
 
 # Code
+
+## Code Style
+
+> Official documentation [Code Style](https://www.jetbrains.com/help/idea/settings-code-style.html)
+
+The Plugin ships with predefined code style for ImpEx files which supports different code formatting options.
+
+ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` settings.
+
+<img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/202a738b-8837-4d7e-af4c-bc34023fedd9">
+
 ## Formatting
 ## Completion
 ## Reference Resolution
