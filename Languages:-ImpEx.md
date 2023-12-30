@@ -137,6 +137,8 @@ Code completion will be available for multiple places and in various circumstanc
 
 <img width="752" alt="Screenshot 2023-12-30 at 13 25 47" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/604acac1-25f1-4723-a8de-d3d44e9d1619">
 
+**Header abbreviations** - as a continuation of the previous completion, the Plugin also adds configuration based aliases, read more in official documentation [Header Abbreviations](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/2fb5a2a780c94325b4a48ff62b36ab23.html?locale=en-US#loio8dc634c453104f4ea246263a00b51842)
+
 
 ## Reference Resolution
 
