@@ -1,39 +1,66 @@
 > Official documentation on [ImpEx](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/8bee5297866910149854898187b16c96.html).
- 
+
 [![Grammar](https://img.shields.io/badge/Grammar-ImpEx.bnf-blue)](https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/src/com/intellij/idea/plugin/hybris/impex/Impex.bnf)
 [![Lexer](https://img.shields.io/badge/Lexer-ImpEx.flex-blue)](https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/src/com/intellij/idea/plugin/hybris/impex/Impex.flex)
+
+Thanks to the custom language model support enabled by the Plugin it is possible to use core and rich features of the IntelliJ IDEA.
 
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/impexFile.svg" height="16px" width="16px"/>
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/impexFile_dark.svg" height="16px" width="16px"/> Custom icon for ImpEx file type is shipped with The Plugin.
 
-Thanks to custom language model support enabled by the Plugin it is possible to use core and rich features of the IntelliJ IDEA.
+# File Creation
 
-* Language model
-  * variables
-  * header (modes, parameters, nested parameters, modifiers, abbreviations)
-  * value lines (subtypes, values, multiline values)
-  * document id
-  * types
+> Official documentation on [Scratch files](https://www.jetbrains.com/help/idea/scratches.html) | [File templates](https://www.jetbrains.com/help/idea/using-file-and-code-templates.html#create-new-template).
 
-* Global type system
-* File template - support scratch files
-* Color schema, both Dark and Default
-* Syntax highlighting
-* Syntax commenting
-* Syntax formatter
-* Code formatting
-* Code completion
-* Code reference resolution
-* Usage highlighting
-* Reference search
-* Usages search
-* In-place documentation
-* Structure view
-* Breadcrumb navigation
-* Refactoring support + renaming
-* Live templates
-* Language injection
-* Inlay hints
-* Actions toolbar
-* Inspection rules & fixes
-* User rights (?)
+It is possible to create new blank ImpEx file at any moment, just start typing `ImpEx` in the Scratches popup and click enter. Created ImpEx scratch file will not have any content.
+
+<img width="387" alt="Screenshot 2023-12-30 at 11 03 22" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/3bce0f9d-6d8a-4874-ba86-6ac6cae26481">
+
+On other hand, when ImpEx file is created via context menu `File` -> `New` -> `ImpEx File` it will be created from the [internal template](https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/fileTemplates/internal/ImpEx%20File.impex.ft).
+
+```
+UPDATE GenericItem[processor = de.hybris.platform.commerceservices.impex.impl.ConfigPropertyImportProcessor]; pk[unique = true]
+
+```
+
+<img width="376" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/ac1ce87d-2272-43a1-9302-1d49c0b057c8">
+
+# Color Scheme
+
+> Official documentation [Color Scheme](https://www.jetbrains.com/help/idea/settings-colors-and-fonts.html).
+
+The Plugin ships color schemes for both **Default** <sup>(light)</sup> and **Darkula** <sup>(dark)</sup> color schemes.
+
+ImpEx Color scheme can be customised via IntelliJ IDEA application `Color Scheme` settings.
+
+<img width="1012" alt="Screenshot 2023-12-30 at 11 33 55" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/1c3f69e3-7333-484b-89cd-3115de318dbc">
+
+# Language Model
+    * variables
+    * header (modes, parameters, nested parameters, modifiers, abbreviations)
+    * value lines (subtypes, values, multiline values)
+    * document id
+    * types
+
+# Global Type System
+# Syntax Highlighting
+# Syntax Commenting
+# Syntax Formatter
+# Code Formatting
+# Code Completion
+# Code Reference Resolution
+# Usage Highlighting
+# Reference Search
+# Usages Search
+# In-place Documentation
+# Structure View
+# Breadcrumb Navigation
+# Refactoring Support + Renaming
+# Live Templates
+# Language Injection
+# Inlay Hints
+# Actions Toolbar
+# Inspection Rules & Fixes
+# User Rights
+
+> User Rights details is out of the scope and are covered in a separate wiki [User Rights](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx-%E2%80%90-User-Rights).
