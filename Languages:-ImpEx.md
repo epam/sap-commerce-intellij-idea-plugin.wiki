@@ -57,6 +57,16 @@ ImpEx Color scheme can be customised via IntelliJ IDEA application `Color Scheme
 
 <img width="1012" alt="Screenshot 2023-12-30 at 11 33 55" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/1c3f69e3-7333-484b-89cd-3115de318dbc">
 
+# Code Style
+
+> Official documentation [Code Style](https://www.jetbrains.com/help/idea/settings-code-style.html)
+
+The Plugin ships with predefined code style for ImpEx files which supports different code formatting options.
+
+ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` settings.
+
+<img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/202a738b-8837-4d7e-af4c-bc34023fedd9">
+
 # Language Model
     * variables
     * header (modes, parameters, nested parameters, modifiers, abbreviations)
