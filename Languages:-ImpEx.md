@@ -89,6 +89,29 @@ ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` se
 # Breadcrumb Navigation
 # Refactoring Support + Renaming
 # Live Templates
+
+> Official documentation [Live Templates](https://www.jetbrains.com/help/idea/using-live-templates.html)
+
+**deleteAll** - injects template code for deleting all objects by type.
+
+```
+#PLEASE BE CAREFUL with this and add catalog version to the parameters if needed to avoid removing configuration from all sites
+REMOVE [batchmode=true];itemtype(code)[unique=true]
+;
+```
+
+<img width="612" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/7adbeb38-91b4-405b-813b-a4a325fb1422">
+
+**userrights** - injects User Rights template code for an object.
+
+```
+$START_USERRIGHTS
+Type;UID;MemberOfGroups;Password;Target;read;change;create;remove;change_perm
+UserGroup;;;;;;;;;
+$END_USERRIGHTS
+```
+<img width="612" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/34989606-eaa1-4be0-83e5-6febfcaf0dc0">
+
 # Language Injection
 # Inlay Hints
 # Actions Toolbar
