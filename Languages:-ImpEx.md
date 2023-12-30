@@ -91,7 +91,7 @@ When user places a cursor on a value line element the Plugin will highlight corr
 
 <img width="1053" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/cdeb1233-17c9-4394-b198-1426b48fb63a">
 
-When user places a cursor on a header parameter the Plugin will highlight all related value groups. It does not matter is cursor is placed on a parameter itself or one of it nested modifiers.
+When user places a cursor on a header parameter the Plugin will highlight all related value groups. It does not matter if cursor is placed on a parameter itself or one of its nested modifiers.
 
 <img width="1053" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/bcadf193-e170-4532-8ffc-97fcfa9c7e25">
 
