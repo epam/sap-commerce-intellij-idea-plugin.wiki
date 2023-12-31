@@ -135,11 +135,41 @@ Code completion will be available for multiple places and in various circumstanc
 
 <img width="752" alt="Screenshot 2023-12-30 at 13 19 44" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/63f3dd9a-f852-4068-9ce0-ace13db41018">
 
-**Header parameter** - after the `;` character in the header line. Also known as `attributes`.
+**Type modifier** - after `[` character and right after the type declaration in the header _or_ after `,` character within the `<Type>[ ... ]` block.
+
+<img width="774" alt="Screenshot 2023-12-31 at 11 32 14" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/72cc334c-c27d-4b2e-829b-ec79ccc5b5a5">
+
+**Type modifier value** - after `=` character in the type modifier block.
+
+There are several modifiers and each may have different values according to official documentation. Depends on the modifier and its type the Plugin may provide different completion.
+
+* **boolean** type - `true` / `false`.
+* **processor** - completion will contain all classes implementing `de.hybris.platform.impex.jalo.imp.ImportProcessor` interface. This functionality depends on readiness of the project index.
+
+<img width="774" alt="Screenshot 2023-12-31 at 11 33 05" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/157d85f1-bd03-4945-a1fa-4c897f543edd">
+
+**Header parameter** - after `;` character in the header line. Also known as `attributes`.
 
 > When type set in a header is resolved all its attributes will be listed.
 
 <img width="752" alt="Screenshot 2023-12-30 at 13 25 47" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/604acac1-25f1-4723-a8de-d3d44e9d1619">
+
+**Attribute parameter modifier** - after `[` character and right after the attribute declaration in the header _or_ after `,` character within the `<attribute>[ ... ]` block.
+
+<img width="774" alt="Screenshot 2023-12-31 at 11 38 53" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/dd171cb3-96d2-437e-b031-efb3c8bbd1aa">
+
+**Attribute parameter modifier value** - after `=` character in the attribute parameter modifier block.
+
+There are several modifiers and each may have different values according to official documentation. Depends on the modifier and its type the Plugin may provide different completion.
+
+* **boolean** type - `true` / `false`.
+* **string** type - any string wrapped in the single quote `'` or plain text.
+* **mode** - `append` <sup>(+)</sup> / `remove` <sup>(-)</sup> / `merge` <sup>(+?)</sup>.
+* **cellDecorator** - completion will contain all classes implementing `de.hybris.platform.util.CSVCellDecorator` interface. This functionality depends on readiness of the project index.
+* **translator** - completion will contain all classes implementing `de.hybris.platform.impex.jalo.translators.AbstractValueTranslator` interface. This functionality depends on readiness of the project index.
+
+<img width="774" alt="Screenshot 2023-12-31 at 11 41 36" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/5c5b358e-d825-49af-927c-aee0673c67bb">
+
 
 **Header abbreviations** - as an addition to the previous completion, the Plugin also adds configuration based aliases, read more in official documentation [Header Abbreviations](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/2fb5a2a780c94325b4a48ff62b36ab23.html?locale=en-US#loio8dc634c453104f4ea246263a00b51842)
 
