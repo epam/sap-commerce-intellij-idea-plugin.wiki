@@ -190,6 +190,9 @@ To distinguish child type from an attribute proper type icon is used in combinat
 
 <img width="774" alt="Screenshot 2023-12-31 at 11 22 48" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/0831791f-464e-4fd1-a597-bf3172dc9c56">
 
+**Sub-type** - when cursor placed at the beginning of a value line. All child types of the type set in header line will be listed in the completion.
+
+<img width="587" alt="Screenshot 2023-12-31 at 11 56 13" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/80eca367-7a24-4af3-89d5-48cbc7c0f0a9">
 
 ## Reference Resolution
 
