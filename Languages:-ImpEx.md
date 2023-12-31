@@ -35,7 +35,8 @@ At this stage the Plugin supports most, if not all, capabilities of the Language
 
 * Macros <sup>(variables)</sup>.
 * Header lines with modes, types, parameters, nested parameters, modifiers, abbreviations.
-* Value lines with subtypes, values, multiline values).
+* Value lines with subtypes, values.
+* Multiline values and multiline header parameters separated with `\` character.
 * Document id.
 * Comments.
 * Scripting.
@@ -124,6 +125,8 @@ ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` se
 
 > Details of the Type System completion is covered in another wiki [Systems: Type System - Code Completion](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Type-System#code-completion).
 
+> Code Completion settings can be adjusted via project specific [Settings](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx#settings).
+
 Code completion will be available for multiple places and in various circumstances.
 
 **Configuration properties** - after `$config-` prefix. 
@@ -203,6 +206,31 @@ To distinguish child type from an attribute proper type icon is used in combinat
 <img width="587" alt="Screenshot 2023-12-31 at 11 56 13" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/80eca367-7a24-4af3-89d5-48cbc7c0f0a9">
 
 ## Reference Resolution
+
+Navigate to the configuration property declaration.
+
+> This feature depends on a [Properties](https://plugins.jetbrains.com/plugin/11594-properties) plugin.
+
+<img width="715" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/a0afacd5-3503-4e5d-99d6-3bf8b2b53449">
+
+Navigate to the class declaration for `processor`, `translator`, `cellDecorator` values.
+
+TODO
+
+## Folding
+
+> Code Folding settings can be adjusted via project specific [Settings](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx#settings).
+
+To improve readability of the ImpEx files the Plugin adds folding feature for multiple elements.
+
+* Resolved configuration property values.
+* Values of the declared macros.
+* Nested header parameters.
+* Header type modifiers.
+* Header attribute parameter modifiers.
+* Value lines.
+
+<img width="1145" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/2fbe89a2-347f-40ea-ab27-da1b7f0a3485">
 
 # Usage Highlighting
 # Reference Search
