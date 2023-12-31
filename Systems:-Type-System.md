@@ -22,3 +22,7 @@
 # Relations
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relation.svg" height="16px" width="16px"/>
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relation_dark.svg" height="16px" width="16px"/> Custom icon.
+
+# Code Completion
+
+TODO: type representation
