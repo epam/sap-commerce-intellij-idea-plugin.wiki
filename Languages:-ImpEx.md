@@ -123,6 +123,8 @@ ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` se
 
 ## Completion
 
+> Details of the Type System completion is covered in another wiki [Systems: Type System - Code Completion](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Type-System#code-completion).
+
 Code completion will be available for multiple places and in various circumstances.
 
 **Header modes** - when cursor is placed on a new line.
@@ -135,9 +137,28 @@ Code completion will be available for multiple places and in various circumstanc
 
 **Header parameter** - after the `;` character in the header line. Also known as `attributes`.
 
+> When type set in a header is resolved all its attributes will be listed.
+
 <img width="752" alt="Screenshot 2023-12-30 at 13 25 47" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/604acac1-25f1-4723-a8de-d3d44e9d1619">
 
-**Header abbreviations** - as a continuation of the previous completion, the Plugin also adds configuration based aliases, read more in official documentation [Header Abbreviations](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/2fb5a2a780c94325b4a48ff62b36ab23.html?locale=en-US#loio8dc634c453104f4ea246263a00b51842)
+**Header abbreviations** - as an addition to the previous completion, the Plugin also adds configuration based aliases, read more in official documentation [Header Abbreviations](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/2fb5a2a780c94325b4a48ff62b36ab23.html?locale=en-US#loio8dc634c453104f4ea246263a00b51842)
+
+> This feature depends on a [Properties](https://plugins.jetbrains.com/plugin/11594-properties) plugin.
+
+**Nested header parameter** - after `(` character in the header parameter.
+
+This completion will include attributes of the header parameter type as well as its child types.
+Resolved child types usually shown at the top of the completion list.
+To distinguish child type from an attribute proper type icon is used in combination with the `child of <Type>` greyed-out typed text.
+
+<img width="774" alt="Screenshot 2023-12-31 at 10 57 20" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b63be82d-155f-42d3-b318-8fd106d406f6">
+<img width="774" alt="Screenshot 2023-12-31 at 11 27 39" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/fe5c9424-e0c1-4300-8208-8944eb83f254">
+
+**Alternative pattern in nested header parameter** - after `|` character in the header parameter.
+
+> Look for `Alternative Pattern` in the official docs [Header](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/1c8f5bebdc6e434782ff0cfdb0ca1847.html).
+
+<img width="774" alt="Screenshot 2023-12-31 at 11 22 48" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/0831791f-464e-4fd1-a597-bf3172dc9c56">
 
 
 ## Reference Resolution
