@@ -74,6 +74,6 @@ Grants access to remote connections settings, as well as shows information about
 
 # Settings
 
-The Plugin's Groovy settings are Project specific and can be found under `[y] SAP Commerce` -> `Project Settings`.
+The Plugin's Groovy settings are Project specific and can be found under `[y] SAP Commerce` -> `Project Settings` -> `Groovy`.
 
 <img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/0b87b81c-5002-4cd6-bb16-441d4bcf6687">
