@@ -33,12 +33,12 @@ It is an ultimate goal to replicate ImpEx language with all its capabilities as 
 
 At this stage the Plugin supports most, if not all, capabilities of the Language, such as:
 
-* macros <sup>(variables)</sup>.
-* header (modes, types, parameters, nested parameters, modifiers, abbreviations).
-* value lines (subtypes, values, multiline values).
-* document id.
-* comments.
-* scripting.
+* Macros <sup>(variables)</sup>.
+* Header lines with modes, types, parameters, nested parameters, modifiers, abbreviations.
+* Value lines with subtypes, values, multiline values).
+* Document id.
+* Comments.
+* Scripting.
 
 # Global Type System
 
