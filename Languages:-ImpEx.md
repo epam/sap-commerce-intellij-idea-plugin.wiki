@@ -78,7 +78,6 @@ The Plugin will color odd / even value lines and, in addition to that, `unique=t
 
 <img width="765" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/7c913aa2-e575-4c74-b02f-8a1deebc424f">
 
-
 ImpEx Color scheme can be customised via IntelliJ IDEA application `Color Scheme` settings.
 
 <img width="1012" alt="Screenshot 2023-12-30 at 11 33 55" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/1c3f69e3-7333-484b-89cd-3115de318dbc">
@@ -253,3 +252,9 @@ The Plugin adds possibility to add copyright block to an ImpEx file.
 # User Rights
 
 > User Rights details is out of the scope and are covered in a separate wiki [User Rights](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx-%E2%80%90-User-Rights).
+
+# Settings
+
+The Plugin's ImpEx settings are Project specific and can be found under `[y] SAP Commerce` -> `Project Settings` -> `ImpEx`.
+
+<img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b0129a9a-53a8-437c-b48b-56ca5d4ad3b8">
