@@ -127,6 +127,16 @@ ImpEx Code style can be customised via IntelliJ IDEA application `Code Style` se
 
 Code completion will be available for multiple places and in various circumstances.
 
+**Configuration properties** - after `$config-` prefix. 
+
+> This feature depends on a [Properties](https://plugins.jetbrains.com/plugin/11594-properties) plugin.
+
+<img width="723" alt="Screenshot 2023-12-31 at 12 04 48" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/d01639ce-aa67-44c7-a985-932b3e1c6119">
+
+**Macros** - almost anywhere, ensure order correctness of the macro declaration and its usage.
+
+<img width="735" alt="Screenshot 2023-12-31 at 12 08 51" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/8bf99cde-c64f-4b91-b7f4-b69efe1bc519">
+
 **Header modes** - when cursor is placed on a new line.
 
 <img width="336" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/df771711-7e4e-49e5-89a7-2e026529ee8a">
@@ -135,11 +145,11 @@ Code completion will be available for multiple places and in various circumstanc
 
 <img width="752" alt="Screenshot 2023-12-30 at 13 19 44" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/63f3dd9a-f852-4068-9ce0-ace13db41018">
 
-**Type modifier** - after `[` character and right after the type declaration in the header _or_ after `,` character within the `<Type>[ ... ]` block.
+**Type modifiers** - after `[` character and right after the type declaration in the header _or_ after `,` character within the `<Type>[ ... ]` block.
 
 <img width="774" alt="Screenshot 2023-12-31 at 11 32 14" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/72cc334c-c27d-4b2e-829b-ec79ccc5b5a5">
 
-**Type modifier value** - after `=` character in the type modifier block.
+**Type modifier values** - after `=` character in the type modifier block.
 
 There are several modifiers and each may have different values according to official documentation. Depends on the modifier and its type the Plugin may provide different completion.
 
@@ -148,17 +158,17 @@ There are several modifiers and each may have different values according to offi
 
 <img width="774" alt="Screenshot 2023-12-31 at 11 33 05" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/157d85f1-bd03-4945-a1fa-4c897f543edd">
 
-**Header parameter** - after `;` character in the header line. Also known as `attributes`.
+**Header parameters** - after `;` character in the header line. Also known as `attributes`.
 
 > When type set in a header is resolved all its attributes will be listed.
 
 <img width="752" alt="Screenshot 2023-12-30 at 13 25 47" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/604acac1-25f1-4723-a8de-d3d44e9d1619">
 
-**Attribute parameter modifier** - after `[` character and right after the attribute declaration in the header _or_ after `,` character within the `<attribute>[ ... ]` block.
+**Attribute parameter modifiers** - after `[` character and right after the attribute declaration in the header _or_ after `,` character within the `<attribute>[ ... ]` block.
 
 <img width="774" alt="Screenshot 2023-12-31 at 11 38 53" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/dd171cb3-96d2-437e-b031-efb3c8bbd1aa">
 
-**Attribute parameter modifier value** - after `=` character in the attribute parameter modifier block.
+**Attribute parameter modifier values** - after `=` character in the attribute parameter modifier block.
 
 There are several modifiers and each may have different values according to official documentation. Depends on the modifier and its type the Plugin may provide different completion.
 
@@ -170,12 +180,11 @@ There are several modifiers and each may have different values according to offi
 
 <img width="774" alt="Screenshot 2023-12-31 at 11 41 36" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/5c5b358e-d825-49af-927c-aee0673c67bb">
 
-
 **Header abbreviations** - as an addition to the previous completion, the Plugin also adds configuration based aliases, read more in official documentation [Header Abbreviations](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/2fb5a2a780c94325b4a48ff62b36ab23.html?locale=en-US#loio8dc634c453104f4ea246263a00b51842)
 
 > This feature depends on a [Properties](https://plugins.jetbrains.com/plugin/11594-properties) plugin.
 
-**Nested header parameter** - after `(` character in the header parameter.
+**Nested header parameters** - after `(` character in the header parameter.
 
 This completion will include attributes of the header parameter type as well as its child types.
 Resolved child types usually shown at the top of the completion list.
@@ -184,13 +193,13 @@ To distinguish child type from an attribute proper type icon is used in combinat
 <img width="774" alt="Screenshot 2023-12-31 at 10 57 20" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b63be82d-155f-42d3-b318-8fd106d406f6">
 <img width="774" alt="Screenshot 2023-12-31 at 11 27 39" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/fe5c9424-e0c1-4300-8208-8944eb83f254">
 
-**Alternative pattern in nested header parameter** - after `|` character in the header parameter.
+**Alternative patterns in nested header parameter** - after `|` character in the header parameter.
 
 > Look for `Alternative Pattern` in the official docs [Header](https://help.sap.com/docs/SAP_COMMERCE_CLOUD_PUBLIC_CLOUD/aa417173fe4a4ba5a473c93eb730a417/1c8f5bebdc6e434782ff0cfdb0ca1847.html).
 
 <img width="774" alt="Screenshot 2023-12-31 at 11 22 48" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/0831791f-464e-4fd1-a597-bf3172dc9c56">
 
-**Sub-type** - when cursor is placed at the beginning of a value line. All child types of the type set in header line will be listed in the completion.
+**Sub-types** - when cursor is placed at the beginning of a value line. All child types of the type set in header line will be listed in the completion.
 
 <img width="587" alt="Screenshot 2023-12-31 at 11 56 13" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/80eca367-7a24-4af3-89d5-48cbc7c0f0a9">
 
