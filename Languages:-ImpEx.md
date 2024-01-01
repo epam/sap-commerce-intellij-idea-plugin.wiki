@@ -156,6 +156,9 @@ Code completion will be available for multiple places and in various circumstanc
 There are several modifiers and each may have different values according to official documentation. Depends on the modifier and its type the Plugin may provide different completion.
 
 * **boolean** type - `true` / `false`.
+* **disable.UniqueAttributesValidator.for.types** - completion will contain all Item types, Enum types and Relation types.
+* **disable.interceptor.beans** - completion will contain all Spring beans implementing `de.hybris.platform.servicelayer.interceptor.impl.InterceptorMapping`. This functionality depends on readiness of the project index and enabled only for IntelliJ IDEA Ultimate.
+* **disable.interceptor.types** - completion will contain all available Interceptor types, such as `validate`.
 * **processor** - completion will contain all classes implementing `de.hybris.platform.impex.jalo.imp.ImportProcessor` interface. This functionality depends on readiness of the project index.
 
 <img width="774" alt="Screenshot 2023-12-31 at 11 33 05" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/157d85f1-bd03-4945-a1fa-4c897f543edd">
