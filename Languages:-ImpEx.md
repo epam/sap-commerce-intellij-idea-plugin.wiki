@@ -347,7 +347,11 @@ $END_USERRIGHTS
 
 # Language Injection
 
-TODO
+**Groovy** language injection [Groovy - ImpEx](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-Groovy#impex)
+
+**JavaScript** language injection [JavaScript - ImpEx](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-JavaScript#impex)
+
+**FlexibleSearch** language injection [FlexibleSearch - ImpEx](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-FlexibleSearch#impex)
 
 # Inlay Hints
 
