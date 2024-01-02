@@ -282,8 +282,17 @@ To improve readability of the ImpEx files the Plugin adds folding feature for mu
 <img width="1177" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f8c943e0-d87c-4669-8840-3dc4b037e450">
 
 # Usage Highlighting
+
+TODO
+
 # Reference Search
+
+TODO
+
 # Usages Search
+
+TODO
+
 # In-place Documentation
 
 To minimise need to return back to official SAP documentation the Plugin adds in-place documentation for attribute modifiers.
@@ -337,8 +346,18 @@ $END_USERRIGHTS
 <img width="612" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/34989606-eaa1-4be0-83e5-6febfcaf0dc0">
 
 # Language Injection
+
+TODO
+
 # Inlay Hints
+
+It is possible to show default values set via `default` modifier.
+
+<img width="1021" alt="Screenshot 2024-01-02 at 13 19 05" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/d134c4f8-d3ac-45cd-8365-c1a27f45902c">
+
 # Actions Toolbar
+
+TODO
 
 # Copyright
 
@@ -349,6 +368,9 @@ The Plugin adds possibility to add copyright block to an ImpEx file.
 <img width="1012" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/c85fa478-3ca6-4c16-bcb6-7abc56d10eb6">
 
 # Inspection Rules & Fixes
+
+TODO
+
 # User Rights
 
 > User Rights details is out of the scope and are covered in a separate wiki [User Rights](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-ImpEx-%E2%80%90-User-Rights).
