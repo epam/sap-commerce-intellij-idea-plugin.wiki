@@ -276,16 +276,41 @@ To improve readability of the ImpEx files the Plugin adds folding feature for mu
 * Header type modifiers.
 * Header attribute parameter modifiers.
 * Value lines.
+* Permission value of the User Rights block.
 
 <img width="1145" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/2fbe89a2-347f-40ea-ab27-da1b7f0a3485">
+<img width="1177" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f8c943e0-d87c-4669-8840-3dc4b037e450">
 
 # Usage Highlighting
 # Reference Search
 # Usages Search
 # In-place Documentation
+
+To minimise need to return back to official SAP documentation the Plugin adds in-place documentation for attribute modifiers.
+
+<img width="1177" alt="Screenshot 2024-01-02 at 13 12 34" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f0552067-35b1-4ee4-95d7-cebb696838ab">
+
+In addition to SAP's documentation the Plugin generates one on a fly for Item Types.
+
+<img width="1177" alt="Screenshot 2024-01-02 at 13 14 50" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/2da99d8c-6f2b-4d84-a4f7-23727ee95f9d">
+
 # Structure View
+
+Custom structure view is available for each ImpEx file and can be accessed at any moment.
+
+<img width="530" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/a341ed34-436b-433a-94f7-55be6a7bc04a">
+
 # Breadcrumb Navigation
-# Refactoring Support + Renaming
+
+> Official documentation [Breadcrumbs](https://www.jetbrains.com/help/idea/settings-editor-breadcrumbs.html)
+
+To simplify navigation through ImpEx the Plugin adds support of the breadcrumb for header and value lines.
+
+# Refactoring Support
+
+The Plugin enables macro renaming support via IDEA refactoring capabilities.
+
+<img width="1177" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/5871fb24-5f24-4f78-a317-0cfaae3b48be">
 
 # Live Templates
 
