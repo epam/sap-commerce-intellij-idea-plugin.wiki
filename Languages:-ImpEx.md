@@ -210,15 +210,59 @@ To distinguish child type from an attribute proper type icon is used in combinat
 
 ## Reference Resolution
 
-Navigate to the configuration property declaration.
+**Navigate to the configuration property declaration.**
 
 > This feature depends on a [Properties](https://plugins.jetbrains.com/plugin/11594-properties) plugin.
 
 <img width="715" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/a0afacd5-3503-4e5d-99d6-3bf8b2b53449">
 
-Navigate to the class declaration for `processor`, `translator`, `cellDecorator` values.
+**Navigate to the Item Type declaration <sup>(s)</sup>.**
 
-TODO
+There are various places with injected reference to the Item Type declaration.
+
+* Item type in the header line.
+* Sub-type set as a first value in the value line.
+* Value of the `disable.UniqueAttributesValidator.for.types`.
+* Item type in the nested types of the parameter.
+* Value of the `Type` column in the User Rights block.
+* Value of the `Target` column in the User Rights block.
+
+<img width="1134" alt="Screenshot 2024-01-02 at 12 53 58" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/eefb4d82-3a8b-4a76-b151-abffd018db6f">
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/fcdeed30-cd65-4dd4-b11a-3c615e47622b">
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/9906d7ac-7c40-41b9-85c9-ad93846f49fd">
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/e281d1ed-2d84-430d-b112-db99f78970f0">
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/6f06b472-d2c1-4e95-bb2b-f839e3fb080b">
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/e7e68f13-4420-447a-84c5-850b5f74a575">
+
+**Navigate to the Item Attribute declaration.**
+
+Attributes enhanced with references for few places.
+
+* Column parameter, `code[unique = true]`.
+* Nested attributes, `catalogVersion(catalog(id), version)`.
+* Value of the `Target` column in the User Rights block.
+
+<img width="1134" alt="Screenshot 2024-01-02 at 12 57 50" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/3a38bc02-3abd-4d74-96f0-9b69a9803765">
+<img width="1134" alt="Screenshot 2024-01-02 at 12 58 05" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/3ccf334f-5364-4878-8e05-213a91dfd4fb">
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/625cbdd9-3245-4d3b-8863-74dab28d3f39">
+
+**Navigate to the class declaration.**
+
+Class specific reference will be injected in various places.
+
+* Value of the type modifier `processor`.
+* Value of the parameter attribute modifiers `translator` and `cellDecorator`.
+
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/91da5e49-2980-47ed-abb6-e815f7cf2eac">
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/c0a74a3d-f3f5-48b9-a36f-43ad7ded774b">
+
+**Navigate to the InterceptorType enum value.**
+
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/a4fdd2f5-09dd-46c8-9b35-4d2af391fde1">
+
+**Navigate to the Spring Bean declaration.**
+
+<img width="1134" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/a0ffb0dc-e200-41c1-86c8-d8b7387ca632">
 
 ## Folding
 
