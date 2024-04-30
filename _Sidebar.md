@@ -24,6 +24,7 @@ Languages
   * [JavaScript](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Languages:-JavaScript)
 
 Integrations
+  * [CCv2](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Integrations:-CCv2)
   * [Spring](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Integrations:-Spring)
 
 Diagrams
