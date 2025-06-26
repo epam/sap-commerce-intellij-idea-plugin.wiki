@@ -7,3 +7,24 @@ Thanks to the custom language model support enabled by the Plugin it is possible
 
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/aclFile.svg" height="16px" width="16px"/>
 <img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/aclFile_dark.svg" height="16px" width="16px"/> Custom icon for ImpEx file type is shipped with The Plugin.
+
+# File
+
+> Official documentation on [Scratch files](https://www.jetbrains.com/help/idea/scratches.html) | [File templates](https://www.jetbrains.com/help/idea/using-file-and-code-templates.html#create-new-template).
+
+The Plugin adds new file type `Access Control Lists` with the `.acl` file extension.
+
+Thanks to that it is possible to create new blank ImpEx file at any moment, just start typing `ACL` in the Scratches popup and click enter. Created ACL scratch file will not have any content.
+
+<img width="387" alt="image" src="https://github.com/user-attachments/assets/d4ed263a-384b-4160-9982-4dd8bd91e6cc" />
+
+On other hand, when ACL file is created via context menu `File` -> `New` -> `Access Control Lists File` it will be created from the [internal template](https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/fileTemplates/internal/Acl%20File.acl.ft).
+
+```
+$START_USERRIGHTS
+Type; UID; MemberOfGroups; Target; read; change; create; delete; change_perm
+$END_USERRIGHTS
+
+```
+
+<img width="854" alt="image" src="https://github.com/user-attachments/assets/d83d0aa3-1276-4bb2-84e8-4175cab676f5" />
