@@ -28,3 +28,17 @@ $END_USERRIGHTS
 ```
 
 <img width="854" alt="image" src="https://github.com/user-attachments/assets/d83d0aa3-1276-4bb2-84e8-4175cab676f5" />
+
+# Language Model & Features
+
+It is an ultimate goal to replicate Access Control Lists language with all its capabilities as it's seen by SAP Commerce.
+
+At this stage the Plugin supports most, if not all, capabilities of the Language, such as:
+
+* Header lines, which can be password un/aware with the strictly defined columns.
+* Type lines with permissions.
+* Value lines with subtypes, values.
+* Permissions (granted, denied, inherited)
+* Comments.
+
+> Macros evaluation is not implemented due low priority.
