@@ -42,3 +42,33 @@ At this stage the Plugin supports most, if not all, capabilities of the Language
 * Comments.
 
 > Macros evaluation is not implemented due low priority.
+
+# Color Scheme
+
+> Official documentation [Color Scheme](https://www.jetbrains.com/help/idea/settings-colors-and-fonts.html).
+
+The Plugin ships color schemes for both **Default** <sup>(light)</sup> and **Darkula** <sup>(dark)</sup> color schemes.
+
+It is possible to customise representation of the various elements of an ImpEx file.
+
+* Macro and variables
+* Header elements
+  * Mandatory parameters
+  * Optional parameters (permissions)
+* Type lines
+* Value and header separators
+* Comment blocks
+* Dot character
+* Start & End of the User Rights
+* Type and Target
+* Permissions
+* References
+* etc.
+
+The Plugin will color odd / even value lines and, in addition to that, `unique=true` parameters will be styled with the **bold** font.
+
+<img width="1094" alt="image" src="https://github.com/user-attachments/assets/e7e4f539-59a1-47b4-96f8-31afcfdf4d0d" />
+
+ACL Color scheme can be customised via IntelliJ IDEA application `Color Scheme` settings.
+
+<img width="1365" alt="image" src="https://github.com/user-attachments/assets/babae27a-c478-4f45-b097-c6e3c21aecac" />
