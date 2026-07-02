@@ -6,6 +6,9 @@ Project
   * [Structure](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Project:-Structure)
   * [Rebuild](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Project:-Rebuild)
 
+AI
+  * [MCP Toolsets](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/AI:-MCP-Toolsets)
+
 Systems
   * [Type System](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems:-Type-System)
     * [Preview](https://github.com/epam/sap-commerce-intellij-idea-plugin/wiki/Systems-Preview:-Type-System-Preview)
