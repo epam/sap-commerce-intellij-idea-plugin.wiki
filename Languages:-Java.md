@@ -16,8 +16,8 @@ For model Item fields which require additional evaluation (such as relations), t
 >
 > It means that if multiple SAP Commerce projects sharing the same model `Item` one has to refresh the Type Renderer beforehand to grab current Project item type details.
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/hybrisIcon.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/hybrisIcon_dark.svg" height="16px" width="16px"/> Icon is added every time when the Plugin identifies model **Item**.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/hybrisIcon.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/hybrisIcon_dark.svg" height="16px" width="16px"/> Icon is added every time when the Plugin identifies model **Item**.
 
 During the debug session if the Plugin identifies SAP Commerce model **Item**, it adds new action `[y] Create Type Renderer` in the corresponding node.
 
@@ -50,8 +50,8 @@ Injection is supported for different string literals declared as constants or va
 
 <img width="901" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/d04a7fe3-1db5-43f1-b859-075013b7b0ab">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/flexibleSearchFileIcon.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/flexibleSearchFileIcon_dark.svg" height="16px" width="16px"/> Gutter pane icon which copies complete & auto-formatted FlexibleSearch to the clipboard and placed on a same line as FlexibleSearch string literal.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/fileTypes/flexibleSearchFile.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/fileTypes/flexibleSearchFile_dark.svg" height="16px" width="16px"/> Gutter pane icon which copies complete & auto-formatted FlexibleSearch to the clipboard and placed on a same line as FlexibleSearch string literal.
 
 <img width="792" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f4c66093-8c10-4fed-a3d6-8d46a7f882c0">
 
@@ -124,12 +124,12 @@ If there are multiple declarations click on a Type Gutter Icon will list all of 
 
 <img width="542" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f7791aaf-c494-4556-9d5c-8ddae763ff4d">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/enum.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/enum_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Enum</strong> declaration and placed on a same line as Enum class.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/enum.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/enum_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Enum</strong> declaration and placed on a same line as Enum class.
 <br><img width="656" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/532ed37f-e841-44c6-849b-0940bdd32f86">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/enumValue.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/enumValue_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Enum - value</strong> declaration and placed on a same line as Enum class.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/enumValue.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/enumValue_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Enum - value</strong> declaration and placed on a same line as Enum class.
 <br><img width="807" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/06e70e0c-f0c1-422d-a0af-7cff95911c8c">
 
 ## Item
@@ -138,32 +138,32 @@ If there are multiple declarations click on a Type Gutter Icon will list all of 
 
 <img width="534" alt="Screenshot 2023-12-27 at 12 10 41" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/85ff6c95-e8ae-4ad7-8eaf-6f1e87d6b2a7">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/item.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/item_dark.svg" height="16px" width="16px"/> Gutter pane icon which leads to <strong>Item</strong> declaration and placed on a same line as Item class.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/item.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/item_dark.svg" height="16px" width="16px"/> Gutter pane icon which leads to <strong>Item</strong> declaration and placed on a same line as Item class.
 <br><img width="655" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/ddfd9abc-80cc-46f5-8a82-b85f163579ad">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/interceptor.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/interceptor_dark.svg" height="16px" width="16px"/> Gutter pane icon which evaluates <strong>Item's</strong> interceptors and placed on a same line as field constant name of `_TYPECODE`.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/interceptor.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/interceptor_dark.svg" height="16px" width="16px"/> Gutter pane icon which evaluates <strong>Item's</strong> interceptors and placed on a same line as field constant name of `_TYPECODE`.
 
 > This feature relies on IntelliJ IDEA Ultimate edition and Spring plugin.
 
 <img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/4e559b2f-c192-42c4-a3d1-cba5928540d0">
 <img width="598" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f6fbd99d-b0d5-47c9-99b0-7baccade8173">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relation.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relation_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation</strong> declaration and placed on a same line as a field constant of the relation used by the Item.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/relation.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/relation_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation</strong> declaration and placed on a same line as a field constant of the relation used by the Item.
 <br>Value of the constant is taken to identify the Relation by its case-insensitive name.
 <br><img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f7afc271-0af9-4107-bff7-e48c353ea680">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/orderingAttribute.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/orderingAttribute_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Item - ordering attribute</strong> declaration.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/orderingAttribute.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/orderingAttribute_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Item - ordering attribute</strong> declaration.
 <br>It is placed on a same line as a field constant of the ordering attribute used by the Item, its value is taken to identify the ordering attribute by its case-insensitive name.
 <br>Ordering attribute is a result of the ordered `one-2-many` relation with ordered flag set to `true` for `many` side of the Relation.
 
 <img width="933" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/72d64133-79bf-4875-bbb7-e3a2de48f896">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/attribute.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/attribute_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Item - attribute</strong> declaration. There are two places in the file where this icon is added.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/attribute.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/attribute_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Item - attribute</strong> declaration. There are two places in the file where this icon is added.
 
 First of all, it is placed on a same line as a field constant of the attribute used by the Item, its value is taken to identify the attribute by its case-insensitive name.
 <br><img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/f9014c24-a56d-47e8-92f1-f2328417d4fd">
@@ -172,9 +172,9 @@ Secondly, it is placed on a same line as a method annotation `@Accessor`, its pa
 <br>
 <img width="935" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/8354f786-69d8-43ef-a865-22ba7de0545e">
 
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relationSource.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relationSource_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation - source</strong> declaration.
-<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relationTarget.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/typeSystem/relationTarget_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation - target</strong> declaration.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/relationSource.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/relationSource_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation - source</strong> declaration.
+<br><img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/relationTarget.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/typeSystem/relationTarget_dark.svg" height="16px" width="16px"/> Gutter pane icon leads to <strong>Relation - target</strong> declaration.
 
 > Both icons will be added in a same way as Item attribute (at constant field and method levels), the Plugin will distinguish attribute declaration from the relation qualifier on its own.
