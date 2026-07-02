@@ -5,8 +5,8 @@
 
 Thanks to the custom language model support enabled by the Plugin it is possible to use core and rich features of the IntelliJ IDEA.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/impexFile.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/fileTypes/impexFile_dark.svg" height="16px" width="16px"/> Custom icon for ImpEx file type is shipped with The Plugin.
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/fileTypes/impexFile.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/fileTypes/impexFile_dark.svg" height="16px" width="16px"/> Custom icon for ImpEx file type is shipped with The Plugin.
 
 # File
 
@@ -370,86 +370,86 @@ Each ImpEx file is enhanced with an action toolbar and set of quickly accessible
 
 Copies content of the current ImpEx file into the ImpEx Console and executes it.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/console/open.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/console/open_dark.svg" height="16px" width="16px"/> <strong>Open file in the ImpEx Console</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/console/open.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/console/open_dark.svg" height="16px" width="16px"/> <strong>Open file in the ImpEx Console</strong>
 <br>
 <img width="293" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/0bd18096-21fb-4075-9e21-8352cf85ba62">
 
 Copies content of the current ImpEx file into the ImpEx Console.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/impex/validate.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/impex/validate_dark.svg" height="16px" width="16px"/> <strong>Validate ImpEx</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/impex/validate.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/impex/validate_dark.svg" height="16px" width="16px"/> <strong>Validate ImpEx</strong>
 <br>
 <img width="203" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/db34a7d4-5c57-4af8-bc8d-ec84a791ff99">
 
 Copies content of the current ImpEx file into the ImpEx Console and executes import in the validation mode.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/tableSelect.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/tableSelect_dark.svg" height="16px" width="16px"/> <strong>Select ImpEx Statement</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/tableSelect.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/tableSelect_dark.svg" height="16px" width="16px"/> <strong>Select ImpEx Statement</strong>
 <br>
 <img width="259" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/20b68f8e-b281-4a85-9962-9e57c3b872b4">
 
 Select ImpEx statement under the cursor.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnMoveLeft.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnMoveLeft_dark.svg" height="16px" width="16px"/> <strong>Move Column Left</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnMoveLeft.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnMoveLeft_dark.svg" height="16px" width="16px"/> <strong>Move Column Left</strong>
 <br>
 <img width="233" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/1860ac0e-cdf6-4363-993d-136fa63baa97">
 
 Moves column to the left when cursor is placed in a value group or header parameter. Action will be disabled if it is already the first column.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnMoveRight.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnMoveRight_dark.svg" height="16px" width="16px"/> <strong>Move Column Right</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnMoveRight.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnMoveRight_dark.svg" height="16px" width="16px"/> <strong>Move Column Right</strong>
 <br>
 <img width="240" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/5e11b3f7-3e82-4eeb-9810-223fc3f51d80">
 
 Moves column to the right when cursor is placed in a value group or header parameter. Action will be disabled if it is already the last column.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnInsertLeft.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnInsertLeft_dark.svg" height="16px" width="16px"/> <strong>Insert Column Left</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnInsertLeft.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnInsertLeft_dark.svg" height="16px" width="16px"/> <strong>Insert Column Left</strong>
 <br>
 <img width="183" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/15de8fe0-7d13-49b5-a1a1-6d0330adaeb2">
 
 Injects new blank column on a left, places cursor to the header parameter and triggers code completion.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnInsertRight.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnInsertRight_dark.svg" height="16px" width="16px"/> <strong>Insert Column Right</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnInsertRight.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnInsertRight_dark.svg" height="16px" width="16px"/> <strong>Insert Column Right</strong>
 <br>
 <img width="191" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/1b1adb4a-8255-4b0b-9bb4-37bc50d8ebe1">
 
 Injects new blank column on a right, places cursor to the header parameter and triggers code completion.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnRemove.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/columnRemove_dark.svg" height="16px" width="16px"/> <strong>Remove Column</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnRemove.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/columnRemove_dark.svg" height="16px" width="16px"/> <strong>Remove Column</strong>
 <br>
 <img width="219" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/9062fde6-f974-4049-bc10-519711cccf18">
 
 Removes the column under the cursor.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/tableRemove.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/tableRemove_dark.svg" height="16px" width="16px"/> <strong>Remove Table</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/tableRemove.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/tableRemove_dark.svg" height="16px" width="16px"/> <strong>Remove Table</strong>
 <br>
 <img width="220" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/59463491-9842-4386-b65c-3914538e3b1f">
 
 Removes ImpEx statement under the cursor. Also can remove User Rights block.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/tableSplitVertically.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/table/tableSplitVertically_dark.svg" height="16px" width="16px"/> <strong>Split Table</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/tableSplitVertically.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/tableSplitVertically_dark.svg" height="16px" width="16px"/> <strong>Split Table</strong>
 <br>
 <img width="186" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/d9f9001c-6952-4012-96af-a4f1aec08372">
 
 Splits ImpEx statement under the cursor, all unique columns will be also available in both split statements.
 
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/settings.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/settings_dark.svg" height="16px" width="16px"/> <strong>Open ImpEx Settings</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/settings.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/settings_dark.svg" height="16px" width="16px"/> <strong>Open ImpEx Settings</strong>
 <br>
 <img width="198" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b647b4e9-81b4-47a5-8b78-32d642e97ca4">
 
 Opens the Plugin specific IDEA settings pane for ImpEx.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/hybrisRemote.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/hybrisRemote_dark.svg" height="16px" width="16px"/> <strong>Active remote connection</strong> <sup>(integration via HAC)</sup>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/hybrisRemote.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/hybrisRemote_dark.svg" height="16px" width="16px"/> <strong>Active remote connection</strong> <sup>(integration via HAC)</sup>
 <br>
 <img width="232" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/c259a4de-8d4b-4298-85fa-5027d88c929c"> 
 <img width="253" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/266c8afa-226b-4e3c-bb13-0148b8c2b87f">
