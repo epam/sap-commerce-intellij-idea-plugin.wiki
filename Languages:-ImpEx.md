@@ -433,16 +433,16 @@ Removes the column under the cursor.
 
 Removes ImpEx statement under the cursor. Also can remove User Rights block.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/tableSplitVertically.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/table/tableSplitVertically_dark.svg" height="16px" width="16px"/> <strong>Split Table</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/impex/actions/tableSplitVertically.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/impex/actions/tableSplitVertically_dark.svg" height="16px" width="16px"/> <strong>Split Table</strong>
 <br>
 <img width="186" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/d9f9001c-6952-4012-96af-a4f1aec08372">
 
 Splits ImpEx statement under the cursor, all unique columns will be also available in both split statements.
 
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/settings.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/settings_dark.svg" height="16px" width="16px"/> <strong>Open ImpEx Settings</strong>
+<img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/expui/general/settings.svg" height="16px" width="16px"/>
+<img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/expui/general/settings_dark.svg" height="16px" width="16px"/> <strong>Open ImpEx Settings</strong>
 <br>
 <img width="198" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/b647b4e9-81b4-47a5-8b78-32d642e97ca4">
 
