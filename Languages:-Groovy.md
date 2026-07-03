@@ -43,29 +43,29 @@ The Toolbar will be automatically added to every Groovy file and give quick acce
 
 Copies content of the current Groovy file into the Groovy Console and execute it in commit mode **ON**.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/console/executeWithCommitModeOff.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/console/executeWithCommitModeOff_dark.svg" height="16px" width="16px"/> <strong>Execute Groovy Script</strong> <sup>(without commit)</sup>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/console/executeRollback.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/console/executeRollback_dark.svg" height="16px" width="16px"/> <strong>Execute Groovy Script</strong> <sup>(without commit)</sup>
 <br>
 <img width="231" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/8c311aa7-5cdb-4300-b586-3a9219cc6032">
 
 Copies content of the current Groovy file into the Groovy Console and execute it in commit mode **OFF**.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/console/open.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/console/open_dark.svg" height="16px" width="16px"/> <strong>Open file in the Groovy Console</strong>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/console/open.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/console/open_dark.svg" height="16px" width="16px"/> <strong>Open file in the Groovy Console</strong>
 <br>
 <img width="283" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/ca3fbd63-62a6-4339-8012-3600987008ef">
 
 Copies content of the current Groovy file into the Groovy Console.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/settings.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/settings_dark.svg" height="16px" width="16px"/> <strong>Open Groovy settings pane</strong>
+<img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/expui/general/settings.svg" height="16px" width="16px"/>
+<img src="https://github.com/JetBrains/intellij-community/blob/master/platform/icons/src/expui/general/settings_dark.svg" height="16px" width="16px"/> <strong>Open Groovy settings pane</strong>
 <br>
 <img width="206" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/df77ddfb-bb3b-4639-a665-d7d9f624cd87">
 
 Opens the Plugin specific IDEA settings pane for Groovy.
 
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/hybrisRemote.svg" height="16px" width="16px"/>
-<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/resources/icons/hybrisRemote_dark.svg" height="16px" width="16px"/> <strong>Active remote connection</strong> <sup>(integration via HAC)</sup>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/hybrisRemote.svg" height="16px" width="16px"/>
+<img src="https://github.com/epam/sap-commerce-intellij-idea-plugin/blob/main/modules/shared/core/resources/icons/hybrisRemote_dark.svg" height="16px" width="16px"/> <strong>Active remote connection</strong> <sup>(integration via HAC)</sup>
 <br>
 <img width="232" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/c259a4de-8d4b-4298-85fa-5027d88c929c"> 
 <img width="253" alt="image" src="https://github.com/epam/sap-commerce-intellij-idea-plugin/assets/2292510/266c8afa-226b-4e3c-bb13-0148b8c2b87f">
